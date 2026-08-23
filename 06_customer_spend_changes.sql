@@ -1,3 +1,5 @@
+-- Tracks each customer's spend change transaction-to-transaction using LAG()
+
 SELECT 
     Customer_ID,
     Transaction_Date,
