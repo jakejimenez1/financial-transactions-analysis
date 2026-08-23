@@ -1,0 +1,11 @@
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS system files
+.DS_Store
+
+# Excel temp/lock files
+~$*.xlsx
+~$*.xls
