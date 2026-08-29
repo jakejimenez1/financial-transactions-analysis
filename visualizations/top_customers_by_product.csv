@@ -1,0 +1,16 @@
+Customer_ID,Product_Name,customer_spending_rank,Total_Spend
+C3288,Coffee Machine,1,6940.28
+C4716,Coffee Machine,2,5796.95
+C4279,Coffee Machine,3,5562.58
+C4543,Headphones,1,6637.67
+C2023,Headphones,2,6243.68
+C0215,Headphones,3,6159.17
+C0518,Laptop,1,6732.43
+C0901,Laptop,2,6418.91
+C3476,Laptop,3,6230.62
+C4693,Smartphone,1,5327.32
+C2585,Smartphone,2,5296.78
+C2676,Smartphone,3,5120.16
+C4651,Tablet,1,5950.77
+C0762,Tablet,2,5887.44
+C1590,Tablet,3,5829.83
