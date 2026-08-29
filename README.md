@@ -16,6 +16,7 @@ This project simulates a real-world analyst workflow: starting with a deliberate
 
 ## Project Structure
 
+```
 financial_transactions/
 ├── excel/
 │   └── financial_transactions_workbook.xlsx (Raw, Working, Clean_Final, Lookup_Tables, pivot tables)
@@ -37,6 +38,7 @@ financial_transactions/
 │   └── top_customers_by_product.csv
 ├── .gitignore
 └── README.md
+```
 
 Note: financial_transactions.db is generated locally by running 01_schema.sql and importing the CSV — it is not tracked in this repository (see .gitignore).
 
