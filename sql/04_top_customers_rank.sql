@@ -16,6 +16,6 @@ WITH customers_ranked AS(
 
 SELECT Customer_ID, Product_Name, customer_spending_rank, Total_Spend
 FROM customers_ranked
-WHERE customer_spending_rank < 6;
+WHERE customer_spending_rank <= 5;
 
 
