@@ -2,7 +2,7 @@
 
 WITH customers_ranked AS(   
     SELECT
-        SUM(Price) as Total_Spend,
+        ROUND(SUM(Price),2) as Total_Spend,
         Product_Name,
         Customer_ID,
         RANK() OVER(
